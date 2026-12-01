@@ -29,7 +29,7 @@ signed **"4 things adults shouldn't believe in"** bookplate. *Free of charge, wh
 </div>
 
 
-Please provide your mailing information below. If you'd like your bookplate personalized, you may request a brief inscription. Space is limited, and I may not be able to accommodate all requests.
+Please provide your mailing information below. If you'd like your bookplate personalized, you may request a brief inscription. Space is limited, and I may not be able to accommodate all requests. I’ll mail one envelope per household. If you bought more than one copy, please note how many bookplates you need in the Personalization field.
 
 
 <p class="required-note"><span class="required">*</span> Required</p>
