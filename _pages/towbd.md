@@ -61,7 +61,7 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 
 > “Rooted in solid scholarship, but it's an easy and accessible read. ... *This One Will Be Different* will, for a long, long while, stand as the foremost statement about and against public subsidies for professional sports facilities.”
 >
-> — Craig Calcaterra, *Rethinking Fandom* ([Full review](https://www.cupofcoffeenews.com/cup-of-coffee-october-5-2026/))
+> — Craig Calcaterra, **Rethinking Fandom** ([Full review](https://www.cupofcoffeenews.com/cup-of-coffee-october-5-2026/))
 
 
 
