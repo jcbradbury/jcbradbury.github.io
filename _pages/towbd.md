@@ -47,6 +47,20 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 
 </div>
 
+## Praise for *This One Will Be Different*
+
+> “A concise history of the economic folly of publicly financed sports stadiums.”
+>
+> — Mark Yost, [**The Wall Street Journal**](https://www.wsj.com/arts-culture/books/this-one-will-be-different-review-how-cities-drop-the-ball-40bee53e)
+
+> “Bradbury’s wheelhouse is mixing hard economic science with a keen eye for the absurd, and he delivers plenty of both here. ... A terrific reference book ... but also a great read.”
+>
+> — Neil deMause, *Field of Schemes* ([Full review](https://www.fieldofschemes.com/2026/11/05/24894/this-one-will-be-different-sums-up-economic-arguments-for-subsidizing-sports-stadiums-none-zero-zilch/))
+
+> “Rooted in solid scholarship, but it's an easy and accessible read. ... *This One Will Be Different* will, for a long, long while, stand as the foremost statement about and against public subsidies for professional sports facilities.”
+>
+> — Craig Calcaterra, *Rethinking Fandom* ([Full review](https://www.cupofcoffeenews.com/cup-of-coffee-october-5-2026/))
+
 *Already purchased the book?* [Request a signed bookplate](/bookplate/).
 
 <!-- -->
