@@ -47,7 +47,7 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 
 </div>
 
-### Praise for *This One Will Be Different*
+### Reviews are in
 
 > “A concise history of the economic folly of publicly financed sports stadiums.”
 >
