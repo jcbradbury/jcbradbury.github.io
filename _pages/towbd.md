@@ -49,7 +49,7 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 
 *Already purchased the book?* [Request a signed bookplate](/bookplate/).
 
-### <u>*Reviews are in*</u>
+#### Praise for *This One Will Be Different*
 
 > “A concise history of the economic folly of publicly financed sports stadiums.”
 >
