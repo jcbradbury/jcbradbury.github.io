@@ -47,7 +47,9 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 
 </div>
 
-### Reviews are in
+*Already purchased the book?* [Request a signed bookplate](/bookplate/).
+
+### <u>*Reviews are in*</u>
 
 > “A concise history of the economic folly of publicly financed sports stadiums.”
 >
@@ -61,7 +63,7 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
 >
 > — Craig Calcaterra, *Rethinking Fandom* ([Full review](https://www.cupofcoffeenews.com/cup-of-coffee-october-5-2026/))
 
-*Already purchased the book?* [Request a signed bookplate](/bookplate/).
+
 
 <!-- -->
 ### Description
