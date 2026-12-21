@@ -83,6 +83,7 @@ Stadium financing involves economic and public-policy issues that can be difficu
 ### The Economics of Publicly Funded Stadiums
 - [America's Addiction to Stadium Subsidies](https://youtube.com/shorts/0V_HpyQxZIU)
 - [Why Stadiums Aren't Economic Catalysts](https://youtube.com/shorts/SIsK1wDDHyA)
+- [Why Are Stadium Lifespans Getting Shorter](https://youtube.com/shorts/mmX9OPgjSZU)
 
 <!--
 - Why do we keep subsidizing stadiums? (to come)
