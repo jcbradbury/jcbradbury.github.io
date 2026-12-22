@@ -75,9 +75,10 @@ In *This One Will Be Different*, sports economist J.C. Bradbury draws from decad
 
 Authoritative yet accessible, this book blends economic analysis, political insight, and vivid storytelling to examine why politicians continue to fall for the stadium grift and presents practical steps for reform. Bradbury argues that improved transparency, greater understanding, and giving voters a direct say at the ballot box have the potential to break the stadium subsidy cycle.
 
+<!--
 ## Other Links
 - [Goodreads](https://www.goodreads.com/book/show/245768742)
 - [Request a review copy](https://academic.oup.com/pages/request-a-review-copy) — for journalists and course instructors
   - ISBN: 9780197820216
-
+-->
 
