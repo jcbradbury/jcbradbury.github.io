@@ -29,7 +29,7 @@ I am an advocate of transparency in research. For studies that include data anal
     - [Ungated](https://onlinelibrary.wiley.com/share/author/DYWN8NTT2IKJZDD7SASA?target=10.1111/ecin.70055) \| [Data and Replication package](https://doi.org/10.3886/E241242V3) 
 
 - [Yes, There is an Economic Consensus that Professional Sports Facilities are Inadvisable Public Investments: A Reply to Johnson, Fort, and Rosentraub](https://journals.sagepub.com/doi/10.1177/08912424261418035), with Brad Humphreys, *Economic Development Quarterly*, 2026  40(2): 179-186. 
-    - [Ungated](https://jcbradbury.com/files/Bradbury_HumphreysEDQ_accepted.pdf)
+    - [Ungated](https://journals.sagepub.com/share/VTBFGP8GXY5CUCANJQUB?target=10.1177/08912424261418035)
 
 
 - [The Impact of MLB Team Relocation on Hotel Demand](https://journals.sagepub.com/doi/10.1177/13548166251405295), with Frank Stephenson, *Tourism Economics*, 2026, 32(8): 1646-1656.
