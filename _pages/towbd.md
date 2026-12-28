@@ -36,7 +36,7 @@ My book **This One Will Be Different: False Promises and Fiscal Realities of Pub
         </ul>
       <li><a href="https://www.acappellabooks.com/pages/books/403899/j-c-bradbury/
       this-one-will-be-different-false-promises-and-fiscal-realities-of-publicly-funded-stadiums">A Cappella Books</a></li>  
-      <li><a href="https://www.amazon.com/dp/0197820212">Amazon</a></li>
+      <li><a href="https://www.amazon.com/dp/0197820212?th=1">Amazon</a></li>
       <li><a href="https://www.barnesandnoble.com/w/this-one-will-be-different-jc-bradbury/1149008693">Barnes & Noble</a></li>
       <li><a href="https://www.booksamillion.com/p/This-One-Will-Be-Different/J-C-Bradbury/9780197820216">Books-A-Million</a></li>
       <li><a href="https://bookshop.org/p/books/this-one-will-be-different-false-promises-and-fiscal-realities-of-publicly-funded-stadiums-professor-of-economics-j-c-bradbury/3fcfe692cf812a1b?ean=9780197820216&next=t">Bookshop.org</a></li>   
