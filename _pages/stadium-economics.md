@@ -98,7 +98,7 @@ Stadium financing involves economic and public-policy issues that can be difficu
 
 
 ## Presentations
- - [The Economics of Publicly Funded Stadiums](https://youtu.be/3BqOjrFFNK0?si=E1Ukdy_kY0DHJ81D),  Webinar discussion focusing on the proposed Moda Center renovations in Portland, Oregon (August 5, 2026).
- - [An Economic History of Ballparks](/files/bradbury_sabr2026.pdf), presented at SABR 54 (Cleveland, July 31, 2026, presentation slides).
+ - [The Economics of Publicly Funded Stadiums](https://youtu.be/3BqOjrFFNK0?si=E1Ukdy_kY0DHJ81D),  Webinar discussion focusing on the proposed Moda Center renovations in Portland, Oregon (August 5, 2026). 
+ - [An Economic History of Ballparks](https://sabr.org/convention/sabr54-presentations#:~:text=RP15%3A%20An%20Economic%20History%20of%20Ballparks), presented at SABR 54 (Cleveland, July 31, 2026).  [Slides](/files/bradbury_sabr2026.pdf) \| [Audio](https://sabr.box.com/shared/static/rlp6yj9b0azqezjs40j59c82rrq3zlaz.mp3) 
  - [Economics of Nissan Stadium Renovation/Replacement](https://www.nashville.gov/departments/council/boards/metro-council/meetings/metropolitan-council-east-bank-stadium-committee-meeting-november-17-2022), Nashville East Bank Stadium Committee, Nashville Metro Council (November 17, 2022).
 
